@@ -2,11 +2,8 @@
 
 *{
   box-sizing: border-box;
-  max-width: 1280px;
-  margin: 0 auto;
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 body{
   height: 100vh;
 }
-  

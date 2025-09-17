@@ -4,22 +4,27 @@ import './index.css'
 import App from './App.jsx'
 import { createBrowserRouter, RouterProvider } from "react-router-dom"
 import CardDetail from './components/CardDetail.jsx'
+import Layout from './Layout.jsx'
 
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <App />
+    element: <Layout />,
+    children: [
+      {
+        path: "/",
+        element: <App />
+      },
+      {
+        path: "/recipe/:id",
+        element: <CardDetail />
+      }
+    ]
   },
-  {
-    path: "/recipe/:id",
-    element: <CardDetail />
-  }
 ])
 
 createRoot(document.getElementById('root')).render(
-  <StrictMode>
     <RouterProvider router={router} />
-  </StrictMode>,
 )
 
 
